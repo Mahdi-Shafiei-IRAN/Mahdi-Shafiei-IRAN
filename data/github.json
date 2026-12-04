@@ -2414,6 +2414,12 @@
         "count": 0,
         "level": 0,
         "weekday": 5
+      },
+      {
+        "date": "2026-12-05",
+        "count": 0,
+        "level": 0,
+        "weekday": 6
       }
     ]
   ],
