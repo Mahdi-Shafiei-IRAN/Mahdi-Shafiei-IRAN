@@ -3,34 +3,34 @@
   "name": "Mahdi",
   "avatar_url": "https://avatars.githubusercontent.com/u/89502274?s=256&u=4a72685b1e0a65e73b1f7ca8f54ad639663cfe4a&v=4",
   "followers": 2,
-  "public_repos": 14,
+  "public_repos": 15,
   "stars": 22,
-  "total_contributions": 835,
+  "total_contributions": 849,
   "languages": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "percent": 43.7
+      "percent": 50.1
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "percent": 28.4
+      "percent": 22.1
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percent": 11.8
+      "percent": 12.4
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percent": 6.6
+      "percent": 7.2
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "percent": 4.6
+      "percent": 4.1
     }
   ],
   "featured": [
@@ -2343,7 +2343,7 @@
       },
       {
         "date": "2026-12-14",
-        "count": 4,
+        "count": 7,
         "level": 1,
         "weekday": 1
       },
@@ -2381,7 +2381,7 @@
     [
       {
         "date": "2026-12-20",
-        "count": 2,
+        "count": 4,
         "level": 1,
         "weekday": 0
       },
@@ -2408,6 +2408,12 @@
         "count": 0,
         "level": 0,
         "weekday": 4
+      },
+      {
+        "date": "2026-12-25",
+        "count": 9,
+        "level": 1,
+        "weekday": 5
       }
     ]
   ],
@@ -2507,6 +2513,15 @@
       "description": "My neon GitHub profile, rebuilt every hour from live stats by a Python bot.",
       "url": "https://github.com/Mahdi-Shafiei-IRAN/Mahdi-Shafiei-IRAN",
       "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "name": "serverchatbot",
+      "description": "",
+      "url": "https://github.com/Mahdi-Shafiei-IRAN/serverchatbot",
+      "stars": 0,
       "forks": 0,
       "language": "Python",
       "language_color": "#3572A5"
