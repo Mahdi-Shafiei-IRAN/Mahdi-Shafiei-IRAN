@@ -10,27 +10,27 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "percent": 49.4
+      "percent": 51.2
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "percent": 25.4
+      "percent": 24.5
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percent": 10.6
+      "percent": 10.2
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percent": 5.9
+      "percent": 5.7
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "percent": 4.1
+      "percent": 4.0
     }
   ],
   "featured": [
